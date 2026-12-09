@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Syed Noor Ali Zaidi | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Syed Noor Ali Zaidi, a computer engineering student in Islamabad. It shows his photo, skills, education timeline, internship and contact links, with an interactive sine-wave physics lab, skill tabs and a light/dark theme switch. Also known as a student CV site or resume page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">Noor Ali Zaidi</a>
+<nav class="links" aria-label="Sections"><a href="#lab">Lab</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#path">Path</a><a href="#beyond">Beyond</a><a href="#contact">Contact</a></nav>
+<button class="theme" id="theme" aria-label="Switch light or dark theme" title="Switch theme">◐</button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<p class="hi">Hello, I’m</p>
+<h1>Syed Noor Ali Zaidi</h1>
+<p class="tag">Computer engineering student in Islamabad who builds for the web and likes turning numbers into answers.</p>
+<div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="#lab">Play with the wave lab</a></div>
+<ul class="facts"><li><b>BS Computer Engineering</b>, IST</li><li><b>Intern</b>, Eurus Technologies</li><li><b>Islamabad</b>, Pakistan</li></ul>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Portrait of Syed Noor Ali Zaidi in a navy blazer and striped tie" width="330" height="330"></div>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+<h2>Wave lab</h2>
+<p class="lead">Physics and mathematics are my strongest subjects. Move the sliders to reshape a sine wave and watch the equation change.</p>
+<div class="panel">
+<canvas id="cv" aria-label="Animated sine wave that responds to the sliders" role="img"></canvas>
+<div class="ctl">
+<p class="eq" id="eq"></p>
+<label for="amp">Amplitude <output id="ampO"></output></label><input id="amp" type="range" min="10" max="100" value="70">
+<label for="frq">Frequency <output id="frqO"></output></label><input id="frq" type="range" min="1" max="8" step=".5" value="2">
+<label for="spd">Speed <output id="spdO"></output></label><input id="spd" type="range" min="0" max="4" step=".5" value="1.5">
+</div></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div>
+<h2>About me</h2>
+<p>I’m a disciplined, curious student who learns quickly and manages time well. Physics and mathematics gave me a habit of breaking problems into small, testable steps, and I’m now growing that into data analysis and web development.</p>
+<p>I’m studying BS Computer Engineering at IST and interning at Eurus Technologies, where I build with HTML, CSS, JavaScript, React, WordPress and Python.</p>
+</div>
+<div class="card"><h3>Languages</h3>
+<div class="lang"><span>Urdu</span><b>Native</b></div>
+<div class="lang"><span>English: reading, listening, writing</span><b>B2</b></div>
+<div class="lang"><span>English: speaking</span><b>B1</b></div>
+</div>
+</div></section>
+
+<section id="skills" class="lab"><div class="wrap">
+<h2>Skills</h2>
+<p class="lead">Pick a group to see what I bring to a project.</p>
+<div class="tabs" role="tablist" aria-label="Skill groups">
+<button class="tab" role="tab" aria-selected="true" data-k="build">Build</button>
+<button class="tab" role="tab" aria-selected="false" data-k="think">Think</button>
+<button class="tab" role="tab" aria-selected="false" data-k="work">Work</button>
+</div>
+<div class="card" role="tabpanel"><p id="sd" style="margin:0"></p><ul class="chips" id="sc"></ul></div>
+</div></section>
+
+<section id="path"><div class="wrap">
+<h2>My path so far</h2>
+<p class="lead">Education and hands-on experience, newest first.</p>
+<ol class="tl">
+<li class="now"><span class="when">2026 – present</span><h3>BS Computer Engineering</h3><p>IST. Building on my maths and physics base with engineering and computing.</p></li>
+<li class="now"><span class="when">2025 – present</span><h3>Intern, Eurus Technologies</h3><p>Hands-on front-end work: HTML, CSS, JavaScript, React, WordPress and Python.</p></li>
+<li><span class="when">2023 – 2025</span><h3>HSSC Pre-Engineering, grade A (77%)</h3><p>FBISE, Rawalpindi. Calculus, geometry, physics, chemistry and English.</p></li>
+<li><span class="when">2021 – 2023</span><h3>SSC Science, grade A1 (87%)</h3><p>FBISE, Rawalpindi. Mathematics, physics, chemistry and Pakistan Studies.</p></li>
+</ol>
+</div></section>
+
+<section id="beyond" class="lab"><div class="wrap">
+<h2>Beyond the screen</h2>
+<p class="lead">Tap a sport to see what it teaches me.</p>
+<div class="sports">
+<button class="card sport" aria-expanded="false"><strong>Basketball</strong><span>Discipline and collaboration as part of a team.</span></button>
+<button class="card sport" aria-expanded="false"><strong>Cricket</strong><span>Competitive, strategic play and reading the situation.</span></button>
+<button class="card sport" aria-expanded="false"><strong>Football</strong><span>Fast team play that builds stamina and coordination.</span></button>
+<button class="card sport" aria-expanded="false"><strong>Chess</strong><span>Analytical, strategic thinking, several moves ahead.</span></button>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<p class="lead">Open to internships, projects and conversations about data, web and engineering.</p>
+<a class="mail" href="mailto:alisyednoor60@gmail.com">alisyednoor60@gmail.com</a>
+<div class="row">
+<a class="btn main" href="mailto:alisyednoor60@gmail.com">Send an email</a>
+<a class="btn" href="https://wa.me/923255328712" target="_blank" rel="noopener">Message on WhatsApp</a>
+<button class="btn" id="copy">Copy email</button>
+</div>
+<p id="cmsg" role="status" style="color:var(--muted);margin:0;min-height:1.6em"></p>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Syed Noor Ali Zaidi. Islamabad, Pakistan.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
